@@ -6,6 +6,11 @@ image: "hotel-exterior-dusk.jpg"
 description: "An honest review of Hotel Carlina, a 5-star ski-in/ski-out hotel in Courchevel 1850: unbeatable location and breakfast, but room and service issues that fell short of the 5-star promise."
 tags: ["France", "Skiing", "Ski Hotels", "Alps", "Courchevel", "Hotel Review", "Courchevel 1850"]
 categories: ["French Alps", "Skiing"]
+# Redirect for a malformed URL Google found (slash instead of hyphen between
+# "ski-in" and "ski-out"): /p/hotel-carlina-review-ski-in/ski-out-luxury-in-
+# courchevel-1850/ 404s. Hugo generates a refresh page at that path pointing
+# here, so the 404 clears and any value consolidates on this post.
+aliases: ["/p/hotel-carlina-review-ski-in/ski-out-luxury-in-courchevel-1850/"]
 ---
 
 *Visited February 2024 • Courchevel, France*
