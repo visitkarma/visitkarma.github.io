@@ -2,12 +2,14 @@
 title: "How I Booked Ethiopian Airlines Business Class to South Africa for 88,000 United Miles"
 date: 2026-12-23
 lastmod: 2026-12-23
-image: "mileageplus-cover.jpg"
+image: "ethiopian-787.jpg"
 categories: ["Points and Miles"]
 tags: ["united", "mileageplus", "miles-pooling", "ethiopian-airlines", "seats-aero", "star-alliance", "business-class", "south-africa", "points-and-miles"]
 description: "How a Seats.aero PRO alert, miles in four family accounts and United's expanded partner-airline pooling rules helped me book Newark to Johannesburg in business class for 88,000 miles."
 slug: "united-miles-pooling-ethiopian-business-class"
 ---
+
+*Cover photo: Ethiopian Airlines Boeing 787-8 at Brussels Airport, [Brussels Airport (Thomas Vandermeiren)](https://commons.wikimedia.org/wiki/File:An_Ethiopian_Airlines_Boeing_787-8_Dreamliner.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/); resized for the web.*
 
 I needed 88,000 United MileagePlus miles to book a one-way business-class ticket from Newark to Johannesburg, almost 11 months in advance. Between my family members' accounts, we had a sizeable stash of miles. Getting them into one usable balance was the challenge.
 
@@ -27,7 +29,11 @@ Seats.aero finds the award availability; it doesn't issue the ticket. I checked 
 | Miles | 88,000, one-way, plus taxes and fees |
 | Booked | Approximately 11 months before departure |
 
-This is a booking success story, not a review of the flight itself. I haven't flown this itinerary yet.
+This is a booking success story, not a review of the flight itself. I haven't flown this itinerary yet. Ethiopian's [official Boeing 787 Cloud Nine gallery](https://corporate.ethiopianairlines.com/AboutEthiopian/Ethiopian-Photo-Gallery/EthiopianBoeing787-Cloud-Nine/1) shows examples of the cabin, but the exact seat configuration can vary.
+
+![Johannesburg skyline after dark, including Ponte City and Hillbrow Tower](johannesburg-night.jpg)
+
+*Johannesburg at night. [South African Tourism](https://commons.wikimedia.org/wiki/File:Cityscape,_Johannesburg,_Gauteng,_South_Africa.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/); resized for the web.*
 
 ## The miles we already had
 
