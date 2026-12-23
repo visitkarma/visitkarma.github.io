@@ -92,12 +92,12 @@ Joining a pool doesn't automatically combine all the balances. You choose how ma
 
 ## How to book using the pool instead of personal miles
 
-The last step wasn't obvious to me at first. When you book an award on United, the site can default to your individual MileagePlus balance even if you've added the miles to a pool.
+The easiest way I found to book with pooled miles was to start from the Miles Pooling page itself.
 
-- Sign in as the pool leader or a member with redemption privileges.
-- Use **Book with miles** to search for your itinerary. Check the cabin on every segment.
-- At checkout, look for **Switch account** and select the miles pool.
-- Check that the full mileage amount is coming out of the pool and pay the taxes and fees with a credit card.
+- Sign in to MileagePlus as the pool leader or a member with redemption privileges.
+- Open the [Miles Pooling page](https://www.united.com/en/us/mileageplus/miles-pooling) and select **Redeem miles**.
+- Search for your itinerary through that button. Check the cabin on every segment.
+- At checkout, United automatically applied my pooled balance. I didn't need to switch accounts manually. Confirm that the miles are coming out of the pool and pay the taxes and fees with a credit card.
 
 You need enough miles in the pool to pay for the entire mileage portion of the ticket. You can't split the mileage payment between your personal account and the pool.
 
