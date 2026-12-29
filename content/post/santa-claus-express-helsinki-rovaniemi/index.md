@@ -12,6 +12,8 @@ categories: ["Travel", "Finland"]
 
 {{< youtube -D_crPZkqsA >}}
 
+[Subscribe to Visit Karma on YouTube](https://www.youtube.com/@visitkarma?sub_confirmation=1) for more family travel reviews.
+
 Rovaniemi in Lapland, Finland, is famous as the home of Santa — and these days it is also known for glass igloo hotels. Instead of flying from Helsinki, you can ride the train: the Santa Claus Express, an overnight sleeper all the way toward the Arctic Circle.
 
 ![Santa Claus Village in Rovaniemi](santa-village.jpg)
@@ -67,6 +69,8 @@ On-time, non-fussy arrival in Rovaniemi — and the train station houses rental 
 ## To the Arctic Circle and Apukka Resort
 
 After a brief stop at the Angry Birds playground, we were off to the Arctic Circle — empty on a late August weekday afternoon. Lunch at the pizza place at one end of the village, and then 15 mins further to the fabulous Apukka Resort.
+
+Where we stayed next: [our Apukka glass igloo review](/p/apukka-glass-igloo-hotel-lapland-lakeside-sauna-and-arctic-bath/), including the family cabin and lakeside sauna.
 
 ![The Arctic Circle](arctic-circle.jpg)
 

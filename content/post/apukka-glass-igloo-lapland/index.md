@@ -14,6 +14,8 @@ You can watch our full stay here:
 
 {{< youtube pu9O_0nRzt8 >}}
 
+[Subscribe to Visit Karma on YouTube](https://www.youtube.com/@visitkarma?sub_confirmation=1) for more family travel reviews.
+
 Our night at Apukka Resort in Lapland, Finland, was spent in a glass igloo on the shores of a lake — a **Lakeside Aurora Cabin Family** at Apukka Glass Igloo Hotel, booked for the lakeside sauna, the Arctic bath, and the chance to sleep under the stars from bed.
 
 Here is our honest look at the cabin, the sauna, the food, and whether it lives up to the dream.
@@ -23,6 +25,8 @@ Here is our honest look at the cabin, the sauna, the food, and whether it lives 
 ## Getting There: Rovaniemi by Train
 
 We arrived in **Rovaniemi by train**, and made a stop at the Santa Village first — a visit to Santa and lunch there before heading to Apukka.
+
+How we got here: [our Helsinki to Rovaniemi sleeper train guide](/p/santa-claus-express-helsinki-to-rovaniemi-overnight-en-suite-sleeper-train/), with a look inside the cabin and what we paid.
 
 ![Arriving in Rovaniemi by train, with a stop at the Santa Village first](arrival-rovaniemi.jpg)
 
